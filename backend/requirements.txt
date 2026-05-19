@@ -1,0 +1,13 @@
+Python
+FastAPI
+LangGraph
+Playwright
+PostgreSQL
+pgvector
+Celery
+Redis
+uvicorn
+sqlalchemy 
+httpx 
+beautifulsoup4 
+python-multipart
